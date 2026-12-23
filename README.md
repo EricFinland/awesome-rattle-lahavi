@@ -66,6 +66,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Anthropic Rattle explained: vs Rust, Verus, Lean](https://www.alekseialeinikov.com/en/blog/topics/ai/anthropic-rattle-explained-verified-language-vs-rust) - Counts the repository's code and proofs, runs AnTT on its standard library and Mathlib translation, and compares where each tool's proof stops.
 - [Building Anthropic's Rattle from source](https://geekcoding101.com/posts/build-anthropic-rattle-from-source) - The full bootstrap on an 8-vCPU cloud machine, with wall time, peak memory, disk use, and cost.
 - [rattle-bench](https://github.com/weklund/rattle-bench) - Thirteen benchmark experiments against pinned Rust and zlib builds, including measured compile times, with raw logs and disassembly.
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that ask an LLM for Rattle code and its proof, counting answers that pass every test but are not proved, with every model reply saved.
 
 ## Discussion
 
